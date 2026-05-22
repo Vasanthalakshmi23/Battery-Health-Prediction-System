@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Battery Result</title>
+<style>
+body {
+    text-align: center;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+.card {
+    background: white;
+    width: 400px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🔋 Battery Health Result</h1>
+
+<div class="card">
+<h2>Battery Health: {{ health }}%</h2>
+<p><b>Reason:</b> {{ reason }}</p>
+</div>
+
+<br>
+
+<h2>📊 Parameter Visualization</h2>
+<img src="data:image/png;base64,{{ plot_url }}">
+
+<br><br>
+<a href="/">⬅ Enter New Values</a>
+
+</body>
+</html>
